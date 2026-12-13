@@ -1,1 +1,2 @@
-Backend Infrastructure Configured
+Backend Infrastructure & Frontend
+
