@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+db.sqlite3
+node_modules/
+.next/
+.env
+*.mp4
+data/
+
+worker/certs/
+
+worker/known_faces/
+worker/models/
+worker/*.pt
+backend/face_photos/
