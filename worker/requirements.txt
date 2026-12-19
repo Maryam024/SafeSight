@@ -1,0 +1,7 @@
+opencv-python>=4.9,<4.12
+mediapipe>=0.10,<0.10.22   # newer releases removed mp.solutions, which pose.py uses
+requests>=2.31
+numpy>=1.26,<2
+cryptography>=42
+qrcode>=7.4   # optional: prints a QR code for the phone link
+ultralytics>=8.3   # automatic sofa / bed / chair detection (YOLOv8n, downloads ~6 MB on first run)
